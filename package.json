@@ -1,0 +1,21 @@
+{
+    "name": "whatsapp-bot",
+    "version": "1.0.0",
+    "private": true,
+    "description": "WhatsApp bot service using Baileys and Express",
+    "main": "src/server.js",
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "node --watch src/server.js"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "dependencies": {
+        "@whiskeysockets/baileys": "^6.7.18",
+        "dotenv": "^16.6.1",
+        "express": "^4.21.2",
+        "pino": "^9.11.0",
+        "qrcode-terminal": "^0.12.0"
+    }
+}
